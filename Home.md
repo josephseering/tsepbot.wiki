@@ -1,3 +1,3 @@
 Welcome to the tsepbot wiki!
 
-What can we put [Arbitrary Link Text](Page 2)?
+What can we put [here](https://github.com/josephseering/tsepbot/wiki/Wiki-page-2)?
